@@ -1,0 +1,32 @@
+2026-04-22 21:08:29,289 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-22 21:08:29,289 - agent - DEBUG - middleware.py - 42 - [log_before_model]HumanMessage | 给我生成报告
+2026-04-22 21:08:31,744 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：get_user_id
+2026-04-22 21:08:31,744 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{}
+2026-04-22 21:08:31,745 - agent - INFO - middleware.py - 24 - [tool monitor]工具get_user_id调用成功
+2026-04-22 21:08:31,745 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-22 21:08:31,746 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 1007
+2026-04-22 21:08:34,194 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：get_current_month
+2026-04-22 21:08:34,194 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{}
+2026-04-22 21:08:34,195 - agent - INFO - middleware.py - 24 - [tool monitor]工具get_current_month调用成功
+2026-04-22 21:08:34,195 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-22 21:08:34,195 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 2025-02
+2026-04-22 21:08:36,163 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：fill_context_for_report
+2026-04-22 21:08:36,163 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{}
+2026-04-22 21:08:36,164 - agent - INFO - middleware.py - 24 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-22 21:08:36,164 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-22 21:08:36,164 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-22 21:08:38,845 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：fetch_external_data
+2026-04-22 21:08:38,845 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'user_id': '1007', 'month': '2025-02'}
+2026-04-22 21:08:38,847 - agent - INFO - middleware.py - 24 - [tool monitor]工具fetch_external_data调用成功
+2026-04-22 21:08:38,848 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-22 21:08:38,848 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | {"特征": "55㎡一居 | 独居 | 复合地板", "效率": "覆盖率:91%\\n日均清扫:36㎡\\n沿边清扫无死角", "耗材": "滤网寿命:剩余75天\\n尘盒清理:每4天", "对比": "清洁效率优于72%小户型用户"}
+2026-04-22 21:08:40,793 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：rag_summarize
+2026-04-22 21:08:40,793 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'query': '小户型复合地板扫地机器人保养建议'}
+2026-04-22 21:08:44,578 - agent - INFO - middleware.py - 24 - [tool monitor]工具rag_summarize调用成功
+2026-04-22 21:08:44,579 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-22 21:08:44,579 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 小户型复合地板使用扫地机器人时，应定期清理机器人滚刷和边刷，避免毛发缠绕；及时清空尘盒，防止灰尘堆积影响吸力；每周用干布擦拭机身传感器，确保导航精准；避免长时间暴晒或潮湿环境存放；建议每3个月检查一次电池状态，保障续航性能。
+2026-04-22 21:08:46,252 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：rag_summarize
+2026-04-22 21:08:46,252 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'query': '提高扫地机器人覆盖率的方法'}
+2026-04-22 21:08:49,189 - agent - INFO - middleware.py - 24 - [tool monitor]工具rag_summarize调用成功
+2026-04-22 21:08:49,190 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-22 21:08:49,190 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 提高扫地机器人覆盖率的方法包括优化路径规划算法、增强传感器精度以更好识别障碍物和边界、合理设置虚拟墙或禁区避免重复清扫无效区域，以及定期清理滚刷和滤网以维持高效运行。

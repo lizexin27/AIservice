@@ -1,0 +1,17 @@
+2026-04-22 20:55:37,900 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-22 20:55:37,900 - agent - DEBUG - middleware.py - 42 - [log_before_model]HumanMessage | 在合肥怎么保养机器人
+2026-04-22 20:55:40,989 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：get_weather
+2026-04-22 20:55:40,990 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'city': '合肥'}
+2026-04-22 20:55:40,991 - agent - INFO - middleware.py - 24 - [tool monitor]工具get_weather调用成功
+2026-04-22 20:55:40,992 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-22 20:55:40,994 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 城市合肥天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
+2026-04-22 20:55:44,945 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：rag_summarize
+2026-04-22 20:55:44,948 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'query': '扫地机器人在晴天、气温26摄氏度、湿度50%环境下的保养方法'}
+2026-04-22 20:55:46,909 - agent - INFO - middleware.py - 24 - [tool monitor]工具rag_summarize调用成功
+2026-04-22 20:55:46,910 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-22 20:55:46,910 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 参考资料中未提及扫地机器人在晴天、气温26摄氏度、湿度50%环境下的具体保养方法。
+2026-04-22 20:55:49,537 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：rag_summarize
+2026-04-22 20:55:49,537 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'query': '扫地机器人日常保养方法'}
+2026-04-22 20:55:52,271 - agent - INFO - middleware.py - 24 - [tool monitor]工具rag_summarize调用成功
+2026-04-22 20:55:52,272 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-22 20:55:52,272 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 定期清理滚刷和边刷上的缠绕物，清空尘盒，擦拭传感器和充电触点，检查并清理滤网，避免在潮湿环境中使用，及时更换磨损配件。

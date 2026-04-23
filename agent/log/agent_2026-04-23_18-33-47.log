@@ -1,0 +1,63 @@
+2026-04-23 18:34:28,116 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-23 18:34:28,116 - agent - DEBUG - middleware.py - 42 - [log_before_model]HumanMessage | 在我当前所在位置的天气下 机器人如何保养
+2026-04-23 18:34:32,393 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：get_user_location
+2026-04-23 18:34:32,393 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{}
+2026-04-23 18:34:32,395 - agent - INFO - middleware.py - 24 - [tool monitor]工具get_user_location调用成功
+2026-04-23 18:34:32,454 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-23 18:34:32,455 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 合肥
+2026-04-23 18:34:35,917 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：get_weather
+2026-04-23 18:34:35,918 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'city': '合肥'}
+2026-04-23 18:34:35,919 - agent - INFO - middleware.py - 24 - [tool monitor]工具get_weather调用成功
+2026-04-23 18:34:36,696 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-23 18:34:36,697 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 城市合肥天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
+2026-04-23 18:34:40,359 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：rag_summarize
+2026-04-23 18:34:40,359 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'query': '晴天26度湿度50%环境下扫地机器人保养方法'}
+2026-04-23 18:34:42,041 - agent - INFO - middleware.py - 24 - [tool monitor]工具rag_summarize调用成功
+2026-04-23 18:34:42,587 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-23 18:34:42,588 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 参考资料中未提及晴天26度湿度50%环境下扫地机器人的具体保养方法。
+2026-04-23 18:34:45,457 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：rag_summarize
+2026-04-23 18:34:45,458 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'query': '扫地机器人日常保养维护方法'}
+2026-04-23 18:34:48,347 - agent - INFO - middleware.py - 24 - [tool monitor]工具rag_summarize调用成功
+2026-04-23 18:34:49,454 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-23 18:34:49,454 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 定期清理滚刷和边刷上的缠绕物，清空尘盒并擦拭滤网，检查并清理传感器和充电触点，避免在潮湿或有水区域使用，长时间不用时断开电源并存放于干燥处。
+2026-04-23 18:35:54,431 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-23 18:35:54,431 - agent - DEBUG - middleware.py - 42 - [log_before_model]HumanMessage | 你好 你是什么模型
+2026-04-23 18:36:11,551 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-23 18:36:11,551 - agent - DEBUG - middleware.py - 42 - [log_before_model]HumanMessage | 你的llm是什么模型
+2026-04-23 18:40:37,450 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-23 18:40:37,450 - agent - DEBUG - middleware.py - 42 - [log_before_model]HumanMessage | 帮我生成报告
+2026-04-23 18:40:42,894 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：get_user_id
+2026-04-23 18:40:42,895 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{}
+2026-04-23 18:40:42,896 - agent - INFO - middleware.py - 24 - [tool monitor]工具get_user_id调用成功
+2026-04-23 18:40:42,971 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-23 18:40:42,973 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 1005
+2026-04-23 18:40:45,819 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：get_current_month
+2026-04-23 18:40:45,819 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{}
+2026-04-23 18:40:45,821 - agent - INFO - middleware.py - 24 - [tool monitor]工具get_current_month调用成功
+2026-04-23 18:40:45,943 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-23 18:40:45,943 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 2025-11
+2026-04-23 18:40:51,085 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：fill_context_for_report
+2026-04-23 18:40:51,085 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{}
+2026-04-23 18:40:51,087 - agent - INFO - middleware.py - 24 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-23 18:40:51,504 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-23 18:40:51,505 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-23 18:40:54,483 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：fetch_external_data
+2026-04-23 18:40:54,483 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'user_id': '1005', 'month': '2025-11'}
+2026-04-23 18:40:54,500 - agent - INFO - middleware.py - 24 - [tool monitor]工具fetch_external_data调用成功
+2026-04-23 18:40:56,387 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-23 18:40:56,388 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | {"特征": "120㎡ | 老人 | 防滑砖", "效率": "手动操作占比:70%\\n定时清扫使用率:7次/周", "耗材": "电池衰减:30%\\n水箱使用率:80%", "对比": "语音控制功能使用熟练+清洁效率提升20%"}
+2026-04-23 18:40:59,417 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：rag_summarize
+2026-04-23 18:40:59,418 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'query': '扫地机器人电池衰减30%维护建议'}
+2026-04-23 18:41:02,680 - agent - INFO - middleware.py - 24 - [tool monitor]工具rag_summarize调用成功
+2026-04-23 18:41:03,972 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-23 18:41:03,972 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 电池衰减30%属于正常老化现象，建议定期清洁机器人滚刷和滤网以降低运行负荷，避免长时间满电存放，使用原装充电器，并在长期不用时将电量保持在40%-60%之间存放。
+2026-04-23 18:41:06,470 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：rag_summarize
+2026-04-23 18:41:06,472 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'query': '防滑砖地面扫地机器人使用技巧'}
+2026-04-23 18:41:09,668 - agent - INFO - middleware.py - 24 - [tool monitor]工具rag_summarize调用成功
+2026-04-23 18:41:11,348 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-23 18:41:11,349 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 在防滑砖地面使用扫地机器人时，应确保地面无明显积水，避免因湿滑影响机器人行走或造成打滑；定期清理滚刷和边刷，防止防滑砖缝隙中的灰尘和颗粒物缠绕；建议选择带有智能识别和强吸力功能的机型，以提升对粗糙表面的清洁效果。
+2026-04-23 18:41:13,646 - agent - INFO - middleware.py - 19 - [tool monitor]执行工具：rag_summarize
+2026-04-23 18:41:13,646 - agent - INFO - middleware.py - 20 - [tool monitor]传入参数：{'query': '老年人使用扫地机器人注意事项'}
+2026-04-23 18:41:18,919 - agent - INFO - middleware.py - 24 - [tool monitor]工具rag_summarize调用成功
+2026-04-23 18:41:20,739 - agent - INFO - middleware.py - 40 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-23 18:41:20,739 - agent - DEBUG - middleware.py - 42 - [log_before_model]ToolMessage | 老年人使用扫地机器人时应注意：选择操作简单、有语音提示或大按钮的机型；确保家中地面无障碍物和电线，避免绊倒或缠绕；定期清理尘盒和滚刷以维持性能；首次使用时应有人陪同指导；避免在湿滑地面使用以防滑倒；注意机器运行时不要靠近转动部件。
